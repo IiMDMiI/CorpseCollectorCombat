@@ -18,7 +18,7 @@ public class Projectile : MonoBehaviour
     private int _ttlAfterImpactMS = 1000;
     [SerializeField] private bool _triggered;
 
-    [SerializeField] private bool _isHoming;
+    [SerializeField] private bool _isHoming; // without homing the arrow may hit adjacent 
     private Vector3 _previousPos;
     private Vector3 _savedRbVelocity;
     private float _savedRbSpeed;
